@@ -1,0 +1,16 @@
+# Telegram API credentials
+# Get these from https://my.telegram.org/apps
+API_ID=your_api_id_here
+API_HASH=your_api_hash_here
+
+# Your phone number (with country code, e.g., +1234567890)
+PHONE_NUMBER=your_phone_number_here
+
+# Target user ID to monitor (you'll need to find this)
+TARGET_USER_ID=target_user_id_here
+
+# Group chat ID to monitor (you'll need to find this)
+GROUP_CHAT_ID=group_chat_id_here
+
+# Your personal chat ID (usually your own user ID)
+PERSONAL_CHAT_ID=your_user_id_here
