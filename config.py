@@ -16,7 +16,7 @@ class Config:
     TARGET_USER_ID = int(os.getenv('TARGET_USER_ID', 0)) if os.getenv('TARGET_USER_ID', '').isdigit() else 0
     
     # Group chat ID to monitor
-    GROUP_CHAT_ID = int(os.getenv('GROUP_CHAT_ID', 0)) if os.getenv('GROUP_CHAT_ID', '').isdigit() else 0
+    GROUP_CHAT_ID = int(os.getenv('GROUP_CHAT_ID', 0)) if os.getenv('GROUP_CHAT_ID', '').lstrip('-').isdigit() else 0
     
     # Personal chat ID for forwarding
     PERSONAL_CHAT_ID = int(os.getenv('PERSONAL_CHAT_ID', 0)) if os.getenv('PERSONAL_CHAT_ID', '').isdigit() else 0
