@@ -3,7 +3,6 @@
 .env.local
 .env.*.local
 dist_windows/.env
-dist/.env
 
 # Python
 __pycache__/
